@@ -8,6 +8,7 @@
 
 * https://github.com/GaloisInc/saw-script/issues/1081
 * https://github.com/GaloisInc/saw-script/issues/1084
+* https://github.com/GaloisInc/saw-script/issues/1085
 
 # Pull requests
 
