@@ -11,6 +11,7 @@
 * https://github.com/GaloisInc/saw-script/issues/1084
 * https://github.com/GaloisInc/saw-script/issues/1085
 * https://github.com/GaloisInc/saw-script/issues/1091
+* https://github.com/GaloisInc/saw-script/issues/1096
 
 # Pull requests
 
