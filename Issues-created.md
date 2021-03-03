@@ -21,6 +21,7 @@
 * https://github.com/GaloisInc/galois-py-toolkit/pull/9
 * https://github.com/GaloisInc/galois-py-toolkit/pull/12
 * https://github.com/GaloisInc/galois-py-toolkit/pull/14
+* https://github.com/GaloisInc/galois-py-toolkit/pull/17
 
 ## `saw-script`
 
