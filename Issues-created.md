@@ -5,6 +5,7 @@
 * https://github.com/GaloisInc/galois-py-toolkit/issues/4
 * https://github.com/GaloisInc/galois-py-toolkit/issues/10
 * https://github.com/GaloisInc/galois-py-toolkit/issues/16
+* https://github.com/GaloisInc/galois-py-toolkit/issues/18
 
 ## `saw-script`
 
