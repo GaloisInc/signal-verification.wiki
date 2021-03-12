@@ -30,3 +30,4 @@
 * https://github.com/GaloisInc/saw-script/pull/1088
 * https://github.com/GaloisInc/saw-script/pull/1092
 * https://github.com/GaloisInc/saw-script/pull/1097
+* https://github.com/GaloisInc/saw-script/pull/1130
