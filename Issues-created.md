@@ -1,11 +1,9 @@
 # Issues
 
-## `galois-py-toolkit`
+## `galois-py-toolkit` (this was later archived in favor of `saw-script`)
 
 * https://github.com/GaloisInc/galois-py-toolkit/issues/4
 * https://github.com/GaloisInc/galois-py-toolkit/issues/10
-* https://github.com/GaloisInc/galois-py-toolkit/issues/16
-* https://github.com/GaloisInc/galois-py-toolkit/issues/18
 
 ## `saw-script`
 
@@ -14,10 +12,12 @@
 * https://github.com/GaloisInc/saw-script/issues/1085
 * https://github.com/GaloisInc/saw-script/issues/1091
 * https://github.com/GaloisInc/saw-script/issues/1096
+* https://github.com/GaloisInc/saw-script/issues/1127
+* https://github.com/GaloisInc/saw-script/issues/1128
 
 # Pull requests
 
-## `galois-py-toolkit`
+## `galois-py-toolkit` (this was later archived in favor of `saw-script`)
 
 * https://github.com/GaloisInc/galois-py-toolkit/pull/9
 * https://github.com/GaloisInc/galois-py-toolkit/pull/12
