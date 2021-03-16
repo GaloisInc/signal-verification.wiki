@@ -1,5 +1,8 @@
 # Issues
 
+## `cryptol`
+* https://github.com/GaloisInc/cryptol/issues/1106
+
 ## `galois-py-toolkit` (this was later archived in favor of `saw-script`)
 
 * https://github.com/GaloisInc/galois-py-toolkit/issues/4
@@ -32,3 +35,4 @@
 * https://github.com/GaloisInc/saw-script/pull/1092
 * https://github.com/GaloisInc/saw-script/pull/1097
 * https://github.com/GaloisInc/saw-script/pull/1130
+* https://github.com/GaloisInc/saw-script/pull/1133
