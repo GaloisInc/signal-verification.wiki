@@ -21,6 +21,10 @@
 
 # Pull requests
 
+## `cryptol`
+
+* https://github.com/GaloisInc/cryptol/pull/1109
+
 ## `galois-py-toolkit` (this was later archived in favor of `saw-script`)
 
 * https://github.com/GaloisInc/galois-py-toolkit/pull/9
