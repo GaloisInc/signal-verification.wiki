@@ -42,3 +42,4 @@
 * https://github.com/GaloisInc/saw-script/pull/1097
 * https://github.com/GaloisInc/saw-script/pull/1130
 * https://github.com/GaloisInc/saw-script/pull/1133
+* https://github.com/GaloisInc/saw-script/pull/1137
